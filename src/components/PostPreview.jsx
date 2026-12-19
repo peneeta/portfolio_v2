@@ -30,7 +30,7 @@ function PostPreview({post}) {
         <>
             <div
             onClick={handleClick}
-            className="relative p-4 max-w-2xl transition-all duration-100 ease-in-out hover:bg-baby-blue hover:border-l-2 hover:border-dodger-blue hover:rounded-r-2xl"
+            className="relative cursor-pointer p-4 max-w-2xl transition-all duration-100 ease-in-out hover:bg-baby-blue hover:border-l-2 hover:border-dodger-blue hover:rounded-r-2xl"
             ref={containerRef}
             onMouseEnter={() => setTooltipVisible(true)}
             onMouseLeave={() => setTooltipVisible(false)}

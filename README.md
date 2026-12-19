@@ -5,6 +5,9 @@ Peneeta Wojcik
 
 The second iteration of my portfolio site (visit it here!! www.peneeta.com)
 
+Here's a pic of the homepage
+![homepage](homepage_v2_screenshot.jpg)
+
 ---
 
 ## Key changes made since the last iteration

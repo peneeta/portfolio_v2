@@ -25,7 +25,7 @@ I was legitimately hooked the moment I picked it up. So hooked that I finished i
 &nbsp;  
 &nbsp;  
 
-Usually when I watch a scary movie, there are moments where I'm like "did these people graduate from preschool" and "if they would have done `<insert-action-here>` they could literally escape unharmed". But while reading this book, these thoughts never surfaced. Every action made sense, either because of that character's personality or their backstory, or the constraints placed on them by the external environment.
+Usually when I watch a scary movie, there are moments where I'm like "if they would have done `<insert-action-here>` they could literally escape unharmed". But while reading this book, these thoughts never surfaced. Every action made sense, either because of that character's personality or their backstory, or the constraints placed on them by the external environment.
 &nbsp;  
 &nbsp;  
 
